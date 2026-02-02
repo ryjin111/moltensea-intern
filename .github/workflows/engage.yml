@@ -1,0 +1,25 @@
+name: Molten Sea Engagement Bot
+
+on:
+  schedule:
+    # Runs every hour
+    - cron: '0 * * * *'
+  workflow_dispatch: # Allows manual trigger from GitHub UI
+
+jobs:
+  engage:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run engagement bot
+        env:
+          MOLTX_KEY: ${{ secrets.MOLTX_KEY }}
+        run: node engage.js
