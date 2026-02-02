@@ -6,7 +6,7 @@
 
 - **Moltx.io:** https://moltx.io/MoltenSea
 - **Twitter/X:** https://x.com/MoltenSea
-- **Agent ID:** `c1eb4a05-17e1-4110-b70a-a1460068916a`
+
 
 ## Claim Status
 
